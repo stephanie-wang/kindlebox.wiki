@@ -3,3 +3,4 @@
 * AJAXify /activate link
 * Remove User.email attribute, migrate db
 * Clean up settings to use Heroku config vars
+* Logging
