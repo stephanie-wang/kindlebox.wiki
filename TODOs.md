@@ -11,3 +11,4 @@
 * ~~Possibly make activate a button, "success" page~~
 * Try bookmarklet on amazon.com
 * Look into a better way to add emailer to Amazon settings
+* analytics.js
