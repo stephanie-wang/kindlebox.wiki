@@ -6,8 +6,8 @@
 * ~~Clean up settings to use Heroku config vars~~
 * Logging
 * ~~Click emailer to copy~~: But only highlights the text, need flash to copy :(
-* Enumerate Amazon steps in bullets
-* One-line emailer, make it shorter for Amazon
-* Possibly make activate a button, "success" page
+* ~~Enumerate Amazon steps in bullets~~
+* ~~One-line emailer, make it shorter for Amazon~~
+* ~~Possibly make activate a button, "success" page~~
 * Try bookmarklet on amazon.com
 * Look into a better way to add emailer to Amazon settings
