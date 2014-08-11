@@ -1,4 +1,4 @@
-* Add Redis proc
+* ~~Add Redis proc~~
     * Check flow from webhooks all the way to send
 * ~~AJAXify `/activate` link~~
     * Decide what it should look like after activated
