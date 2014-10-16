@@ -13,4 +13,5 @@
 * ~~Look into a better way to add emailer to Amazon settings~~ --> bookmarklet!
 * Send mail as on gmail???
 * Catch amazon errors - DUPLICATE_ITEM is still success
+* STAGING mode - send kindle book emails to my gmail too
 * analytics.js
