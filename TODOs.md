@@ -12,4 +12,5 @@
 * ~~Try bookmarklet on amazon.com~~
 * ~~Look into a better way to add emailer to Amazon settings~~ --> bookmarklet!
 * Send mail as on gmail???
+* Catch amazon errors - DUPLICATE_ITEM is still success
 * analytics.js
