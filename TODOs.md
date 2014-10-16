@@ -9,6 +9,7 @@
 * ~~Enumerate Amazon steps in bullets~~
 * ~~One-line emailer, make it shorter for Amazon~~
 * ~~Possibly make activate a button, "success" page~~
-* Try bookmarklet on amazon.com
-* Look into a better way to add emailer to Amazon settings
+* ~~Try bookmarklet on amazon.com~~
+* ~~Look into a better way to add emailer to Amazon settings~~ --> bookmarklet!
+* Send mail as on gmail???
 * analytics.js
