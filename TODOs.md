@@ -14,4 +14,5 @@
 * ~~Send mail as on gmail???~~ --> Try integrating with sendgrid instead
 * Catch amazon errors - DUPLICATE_ITEM is still success
 * STAGING mode - send kindle book emails to my gmail too
+* About page
 * analytics.js
