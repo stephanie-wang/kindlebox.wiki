@@ -12,6 +12,7 @@
 * ~~Try bookmarklet on amazon.com~~
 * ~~Look into a better way to add emailer to Amazon settings~~ --> bookmarklet!
 * ~~Send mail as on gmail???~~ --> Try integrating with sendgrid instead
+* Clean Kindle username input
 * Catch amazon errors - DUPLICATE_ITEM is still success
 * STAGING mode - send kindle book emails to my gmail too
 * About page
