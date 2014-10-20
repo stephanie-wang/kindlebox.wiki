@@ -18,3 +18,9 @@
 * About page
 * Remove race condition on one user's delta
 * analytics.js
+* Send an activation pdf
+* Have 4th instruction fade in after mouseup event on the bookmarklet
+* Have a hover event on bookmarklet with arrow to drag
+* Maybe? Dropbox file viewer after first success - or some other kind of visual feedback
+* Kindlename picker to eliminate step 
+* Sucess page, move 'Stop Kindlebox' button further down (maybe move to new page), highlight the Dropbox/Apps/kindle-box pathname more
