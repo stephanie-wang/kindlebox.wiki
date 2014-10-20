@@ -16,4 +16,5 @@
 * Catch amazon errors - DUPLICATE_ITEM is still success
 * STAGING mode - send kindle book emails to my gmail too
 * About page
+* Remove race condition on one user's delta
 * analytics.js
