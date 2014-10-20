@@ -1,7 +1,7 @@
 * ~~Add Redis proc~~
-    * Check flow from webhooks all the way to send
+    * ~~Check flow from webhooks all the way to send~~
 * ~~AJAXify `/activate` link~~
-    * Decide what it should look like after activated
+    * ~~Decide what it should look like after activated~~
 * ~~Remove `User.email` attribute, migrate db~~
 * ~~Clean up settings to use Heroku config vars~~
 * Logging
@@ -11,7 +11,7 @@
 * ~~Possibly make activate a button, "success" page~~
 * ~~Try bookmarklet on amazon.com~~
 * ~~Look into a better way to add emailer to Amazon settings~~ --> bookmarklet!
-* Send mail as on gmail???
+* ~~Send mail as on gmail???~~ --> Try integrating with sendgrid instead
 * Catch amazon errors - DUPLICATE_ITEM is still success
 * STAGING mode - send kindle book emails to my gmail too
 * analytics.js
