@@ -16,7 +16,9 @@
 * ~~Catch amazon errors - DUPLICATE_ITEM is still success~~
 * STAGING mode - send kindle book emails to my gmail too
 * About page
-* Remove race condition on one user's delta
+* Prepare for multiple celery workers
+    * Remove race condition on one user's delta
+    * cd each celery worker into own dir
 * analytics.js
 * Send an activation pdf
 * ~~Have 4th instruction fade in after mouseup event on the bookmarklet~~
