@@ -26,4 +26,5 @@
 * Maybe? Dropbox file viewer after first success - or some other kind of visual feedback
 * ~~Kindlename picker to eliminate step!~~
     * Make it pretty
+    * Hook up backend to the picker
 * ~~Sucess page, move 'Stop Kindlebox' button further down (maybe move to new page), highlight the Dropbox/Apps/kindle-box pathname more~~
