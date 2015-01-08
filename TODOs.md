@@ -31,3 +31,4 @@
     * About page
     * On success page, mention that it will take some time between adding to Dropbox and syncing
     * On success page, mention how to add files without having them sent to Kindle
+* Set up troubleshooting/feedback email address
