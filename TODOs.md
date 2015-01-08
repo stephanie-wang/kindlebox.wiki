@@ -15,7 +15,6 @@
 * Clean Kindle username input
 * ~~Catch amazon errors - DUPLICATE_ITEM is still success~~
 * STAGING mode - send kindle book emails to my gmail too
-* About page
 * Prepare for multiple celery workers
     * Remove race condition on one user's delta
     * cd each celery worker into own dir
@@ -25,6 +24,10 @@
 * Have a hover event on bookmarklet with arrow to drag
 * Maybe? Dropbox file viewer after first success - or some other kind of visual feedback
 * ~~Kindlename picker to eliminate step!~~
-    * Make it pretty
-    * Hook up backend to the picker
+    * ~~Make it pretty~~
+    * ~~Hook up backend to the picker~~
 * ~~Sucess page, move 'Stop Kindlebox' button further down (maybe move to new page), highlight the Dropbox/Apps/kindle-box pathname more~~
+* A bit of static content
+    * About page
+    * On success page, mention that it will take some time between adding to Dropbox and syncing
+    * On success page, mention how to add files without having them sent to Kindle
