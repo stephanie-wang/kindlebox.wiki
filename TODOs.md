@@ -32,3 +32,8 @@
     * On success page, mention that it will take some time between adding to Dropbox and syncing
     * On success page, mention how to add files without having them sent to Kindle
 * Set up troubleshooting/feedback email address
+* Responsive on mobile - replace with message to go to desktop
+* Update addthis widget
+    * add HN button
+* Add JSX precompilation as deploy step
+* Chrome inspector audits
