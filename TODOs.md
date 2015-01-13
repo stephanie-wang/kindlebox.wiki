@@ -37,3 +37,4 @@
     * add HN button
 * Add JSX precompilation as deploy step
 * Chrome inspector audits
+* Look into rules for noun project...
