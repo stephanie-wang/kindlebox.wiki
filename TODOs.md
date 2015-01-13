@@ -35,6 +35,6 @@
 * Responsive on mobile - replace with message to go to desktop
 * Update addthis widget
     * add HN button
-* Add JSX precompilation as deploy step
+* ~~Add JSX precompilation as deploy step~~
 * Chrome inspector audits
 * Look into rules for noun project...
