@@ -39,3 +39,5 @@
 * Chrome inspector audits
     * ~~Check responsiveness using RWD bookmarklet~~
 * ~~Look into rules for noun project...~~
+* Config script
+    * Fork flask to allows CORS for amazon
