@@ -28,7 +28,7 @@
     * ~~Hook up backend to the picker~~
 * ~~Sucess page, move 'Stop Kindlebox' button further down (maybe move to new page), highlight the Dropbox/Apps/kindle-box pathname more~~
 * A bit of static content
-    * About page
+    * ~~About page~~
     * On success page, mention that it will take some time between adding to Dropbox and syncing
     * On success page, mention how to add files without having them sent to Kindle
 * Set up troubleshooting/feedback email address
@@ -37,4 +37,5 @@
     * add HN button
 * ~~Add JSX precompilation as deploy step~~
 * Chrome inspector audits
-* Look into rules for noun project...
+    * ~~Check responsiveness using RWD bookmarklet~~
+* ~~Look into rules for noun project...~~
