@@ -39,3 +39,8 @@
 * ~~Look into rules for noun project...~~
 * Config script
     * Fork flask to allows CORS for amazon
+* On success page, list which devices are active
+* FINAL CHECKS
+    * mimetypes
+    * many many files added (make sure all get sent, in chunks of 25)
+    * what happens to deregistered accounts?
