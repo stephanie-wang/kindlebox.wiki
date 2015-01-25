@@ -20,17 +20,15 @@
     * cd each celery worker into own dir
 * analytics.js
 * ~~Send an activation pdf~~
+    * ~~On success page, mention that it will take some time between adding to Dropbox and syncing~~
+    * ~~On success page, mention how to add files without having them sent to Kindle~~
 * ~~Have 4th instruction fade in after mouseup event on the bookmarklet~~
 * Have a hover event on bookmarklet with arrow to drag
-* Maybe? Dropbox file viewer after first success - or some other kind of visual feedback
 * ~~Kindlename picker to eliminate step!~~
     * ~~Make it pretty~~
     * ~~Hook up backend to the picker~~
 * ~~Sucess page, move 'Stop Kindlebox' button further down (maybe move to new page), highlight the Dropbox/Apps/kindle-box pathname more~~
-* A bit of static content
-    * ~~About page~~
-    * On success page, mention that it will take some time between adding to Dropbox and syncing
-    * On success page, mention how to add files without having them sent to Kindle
+* ~~About page~~
 * Set up troubleshooting/feedback email address
 * ~~Responsive on mobile - replace with message to go to desktop~~
 * Update addthis widget
