@@ -19,7 +19,7 @@
     * Remove race condition on one user's delta
     * cd each celery worker into own dir
 * analytics.js
-* Send an activation pdf
+* ~~Send an activation pdf~~
 * ~~Have 4th instruction fade in after mouseup event on the bookmarklet~~
 * Have a hover event on bookmarklet with arrow to drag
 * Maybe? Dropbox file viewer after first success - or some other kind of visual feedback
