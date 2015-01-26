@@ -23,7 +23,7 @@
     * ~~On success page, mention that it will take some time between adding to Dropbox and syncing~~
     * ~~On success page, mention how to add files without having them sent to Kindle~~
 * ~~Have 4th instruction fade in after mouseup event on the bookmarklet~~
-* Have a hover event on bookmarklet with arrow to drag
+* ~~Have a hover event on bookmarklet with arrow to drag~~
 * ~~Kindlename picker to eliminate step!~~
     * ~~Make it pretty~~
     * ~~Hook up backend to the picker~~
