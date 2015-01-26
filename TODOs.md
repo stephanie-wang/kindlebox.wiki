@@ -15,8 +15,8 @@
 * Clean Kindle username input
 * ~~Catch amazon errors - DUPLICATE_ITEM is still success~~
 * STAGING mode - send kindle book emails to my gmail too
-* Prepare for multiple celery workers
-    * Remove race condition on one user's delta
+* ~~Prepare for multiple celery workers~~
+    * ~~Remove race condition on one user's delta~~
     * cd each celery worker into own dir
 * analytics.js
 * ~~Send an activation pdf~~
@@ -44,3 +44,4 @@
     * mimetypes
     * many many files added (make sure all get sent, in chunks of 25)
     * what happens to deregistered accounts?
+    * multiple celery workers
