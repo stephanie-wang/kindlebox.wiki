@@ -40,6 +40,7 @@
 * Config script
     * Fork flask to allows CORS for amazon
 * Change .pdf to a personalized .tex file - list which devices are active
+* File size limit
 * FINAL CHECKS
     * mimetypes
     * many many files added (make sure all get sent, in chunks of 25)
