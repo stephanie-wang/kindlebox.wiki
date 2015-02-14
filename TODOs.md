@@ -18,7 +18,7 @@
 * ~~Prepare for multiple celery workers~~
     * ~~Remove race condition on one user's delta~~
     * ~~cd each celery worker into own dir~~
-* analytics.js
+* ~~analytics.js~~
 * ~~Send an activation pdf~~
     * ~~On success page, mention that it will take some time between adding to Dropbox and syncing~~
     * ~~On success page, mention how to add files without having them sent to Kindle~~
