@@ -29,7 +29,6 @@
     * ~~Hook up backend to the picker~~
 * ~~Sucess page, move 'Stop Kindlebox' button further down (maybe move to new page), highlight the Dropbox/Apps/kindle-box pathname more~~
 * ~~About page~~
-* Set up troubleshooting/feedback email address
 * ~~Responsive on mobile - replace with message to go to desktop~~
 * Update addthis widget
     * add HN button
@@ -37,9 +36,7 @@
 * Chrome inspector audits
     * ~~Check responsiveness using RWD bookmarklet~~
 * ~~Look into rules for noun project...~~
-* Config script
-    * Fork flask to allows CORS for amazon
-* Change .pdf to a personalized .tex file - list which devices are active
+
 * File size limit
 * Give subtle patterns credit
 * FINAL CHECKS
@@ -47,3 +44,8 @@
     * many many files added (make sure all get sent, in chunks of 25)
     * what happens to deregistered accounts?
     * multiple celery workers
+* FUTURE
+    * Config script
+        * Fork flask to allows CORS for amazon
+    * Set up mail server on kindlebox.me
+    * Change .pdf to a personalized .tex file - list which devices are active
