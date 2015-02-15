@@ -40,9 +40,9 @@
 * ~~Give subtle patterns credit~~
 
 * FINAL CHECKS
-    * mimetypes
-    * many many files added (make sure all get sent, in chunks of 25)
-    * what happens to deregistered accounts?
+    * ~~mimetypes~~
+    * ~~many many files added (make sure all get sent, in chunks of 25)~~
+    * ~~what happens to deregistered accounts?~~
     * ~~multiple celery workers~~
 
 * FUTURE
