@@ -37,7 +37,7 @@
     * ~~Check responsiveness using RWD bookmarklet~~
 * ~~Look into rules for noun project...~~
 * ~~File size limit~~
-* Give subtle patterns credit
+* ~~Give subtle patterns credit~~
 
 * FINAL CHECKS
     * mimetypes
