@@ -50,3 +50,4 @@
         * Fork flask to allows CORS for amazon
     * Set up mail server on kindlebox.me
     * Change .pdf to a personalized .tex file - list which devices are active
+    * Timestamps on cursors
