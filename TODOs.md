@@ -52,3 +52,4 @@
     * Change .pdf to a personalized .tex file - list which devices are active
     * Timestamps on cursors
     * Have a monitor taks for the celery workers
+    * Fix bug for multiple dropbox accounts
