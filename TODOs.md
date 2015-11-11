@@ -53,7 +53,7 @@
     * Timestamps on cursors
     * Have a monitor taks for the celery workers
     * Fix bug for multiple dropbox accounts
-* Bug: when `kindlebox` task kicks off the first `send_books` task, `send_books` should be non-blocking
+* ~~Bug: when `kindlebox` task kicks off the first `send_books` task, `send_books` should be non-blocking~~
 * Feature: rate limit per user to prevent one user from hogging the queues
     * http://docs.celeryproject.org/en/latest/userguide/calling.html#eta-and-countdown
 * Log analytics
